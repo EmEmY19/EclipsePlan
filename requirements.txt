@@ -1,0 +1,8 @@
+numpy
+pandas
+PyQt5
+matplotlib
+ephem
+astropy
+astroquery
+selenium
